@@ -1,0 +1,5 @@
+tôi đang học c++
+tôi đang học java
+tôi đang học c#
+tôi đang học python
+tôi đang học sql
